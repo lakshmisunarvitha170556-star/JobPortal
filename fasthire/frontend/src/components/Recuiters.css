@@ -1,0 +1,112 @@
+/* Recuiters.css */
+
+.recruiter-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.recruiter-card {
+  width: 100%;
+  max-width: 450px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.recruiter-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #333;
+  font-weight: 700;
+}
+
+.recruiter-subtitle {
+  color: #777;
+  margin-bottom: 25px;
+  font-size: 15px;
+}
+
+/* Buttons container */
+.recruiter-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Common button style */
+.recruiter-buttons button,
+.back-btn {
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+/* Post Job button */
+.btn-post {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+}
+
+.btn-post:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0, 242, 254, 0.3);
+}
+
+/* Applicants button */
+.btn-applicants {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  color: white;
+}
+
+.btn-applicants:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(67, 233, 123, 0.3);
+}
+
+/* Back button */
+.back-btn {
+  margin-top: 25px;
+  width: 100%;
+  background: #f1f1f1;
+  color: #333;
+}
+
+.back-btn:hover {
+  background: #ddd;
+  transform: translateY(-2px);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .recruiter-card {
+    padding: 20px;
+  }
+
+  .recruiter-title {
+    font-size: 24px;
+  }
+}
